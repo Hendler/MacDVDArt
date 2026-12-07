@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.iso
+*.dvdart.json
+*.preview.png
+dvdart-preview.png
